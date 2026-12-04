@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Protocal Gallery - a simple multi-page website built with HTML and CSS.">
+    <title>Signup | protocal Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <main class="auth-wrapper">
+            <!-- Brand panel -->
+            <aside class="auth-brand">
+                <a href="index.html" class="logo"><span class="logo-mark">L</span>Protocal</a>
+                <div>
+                    <h2>Join the community.</h2>
+                    <p>Create your free account and start browsing the gallery.</p>
+                    <ul class="feature-list">
+                        <li>Curated collection of nine scenes</li>
+                        <li>Clean, fast and mobile friendly</li>
+                        <li>Simple and secure sign in</li>
+                    </ul>
+                </div>
+                <p class="brand-note">CCS114 Web Technologies - Prelim Laboratory 2</p>
+            </aside>
+
+        <section class="auth-card">
+            <h1>Create an account</h1>
+            <p class="subtitle">It only takes a minute</p>
+
+            <!-- Submit redirects back to the Login page -->
+            <form action="index.html">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstname">First Name</label>
+                        <input type="text" id="firstname" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Last Name</label>
+                        <input type="text" id="lastname" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-username">Username</label>
+                    <input type="text" id="signup-username" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <!-- Sex -->
+                    <fieldset class="form-group">
+                        <legend>Sex</legend>
+                        <div class="radio-options">
+                            <label><input type="radio" name="sex" value="male" required> Male</label>
+                            <label><input type="radio" name="sex" value="female"> Female</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Birthday -->
+                    <div class="form-group">
+                        <label for="birthday">Birthday</label>
+                        <input type="date" id="birthday" required>
+                    </div>
+                </div>
+
+                <div class="button-stack">
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+
+            <!-- Back to Login link -->
+            <p class="back-link">Already have an account? <a href="index.html">Back to Login</a></p>
+        </section>
+    </main>
+
+</body>
+</html>

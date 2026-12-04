@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Protocal Gallery - a simple multi-page website built with HTML and CSS.">
+    <title>Image Gallery | Protocal Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="gallery.html" class="logo"><span class="logo-mark">L</span>Protocal</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="about.html">About</a>
+            <!-- Logout button -> Login page -->
+            <a href="index.html" class="btn-logout">Logout</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <!-- Website heading and welcome message -->
+        <section class="hero">
+            <span class="eyebrow">Photo Collection</span>
+            <h1>Welcome to the <span>Pride of the Philippines</span></h1>
+            <p>Welcome to Our Gallery! Discover a collection of breathtaking scenes from around the world.</p>
+        </section>
+
+        <!-- Image gallery (CSS Grid, 9 images) -->
+        <section class="gallery-grid" aria-label="Image gallery">
+            <figure class="gallery-item">
+                <img src="images/El Nido.jpg" alt="Where Beauty Meets The Sea" loading="lazy">
+                <figcaption>El Nido <small>Where Beauty Meets The Sea</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Boracay.jpg" alt="Boracay Island" loading="lazy">
+                <figcaption>Boracay Island <small>Paradise Found</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Chocolate hills, Bohol.jpg" alt="Bohol" loading="lazy">
+                <figcaption>Bohol <small>Nature's Perfect Cones</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Siargao.jpg" alt="Siargao Island" loading="lazy">
+                <figcaption>Siargao <small>The Surfing Capital</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Banaue Rice Terraces.jpg" alt="Banaue Rice Terraces" loading="lazy">
+                <figcaption>Banaue Rice Terraces <small>Eight Wonder of The World</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Mayon Volcano.jpg" alt="Mayon Volcano" loading="lazy">
+                <figcaption>Mayon Volcano <small>Beauty and History</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Coron Palawan.jpg" alt="Coron Palawan" loading="lazy">
+                <figcaption>Coron Palawan <small>Crystal Clear Paradise</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Batanes.jpg" alt="Batanes" loading="lazy">
+                <figcaption>Batanes <small>A Peaceful Paradise</small></figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/Kawasan Falls Cebu.jpg" alt="Kawasan Falls" loading="lazy">
+                <figcaption>Kawasan Falls <small>Refreshing Paradise</small></figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <a href="gallery.html" class="logo"><span class="logo-mark">L</span>Protocal</a>
+                <p>A simple photo gallery website built with HTML and CSS for CCS114 Web Technologies.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Account</h3>
+                <ul>
+                    <li><a href="signup.html">Signup</a></li>
+                    <li><a href="index.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 Protocal Gallery. CCS114 Web Technologies - Prelim Laboratory 2.</p>
+    </footer>
+
+</body>
+</html>

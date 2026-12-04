@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Protocal Gallery - a simple multi-page website built with HTML and CSS.">
+    <title>About | Protocal Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="gallery.html" class="logo"><span class="logo-mark">L</span>Protocal</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html" class="active">About</a>
+            <!-- Logout button -> Login page -->
+            <a href="index.html" class="btn-logout">Logout</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="hero">
+            <span class="eyebrow">About Us</span>
+            <h1>About <span>Protocal Gallery</span></h1>
+            <p>A simple multi-page website built with HTML and CSS.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat"><strong>4</strong><span>HTML pages</span></div>
+            <div class="stat"><strong>9</strong><span>Gallery images</span></div>
+            <div class="stat"><strong>1</strong><span>Shared stylesheet</span></div>
+        </section>
+
+        <article class="about-card">
+            <h2>Project Overview</h2>
+            <p>Welcome to our website. We invite you to explore our curated collection of images. Each entry is accompanied by a descriptive caption to provide context. We appreciate your visit and hope you find this presentation informative and visually engaging.</p>
+
+            <h2>Pages</h2>
+            <ul>
+                <li><strong>Login</strong> - entry page with Login and Signup buttons</li>
+                <li><strong>Signup</strong> - registration form with a Back to Login link</li>
+                <li><strong>Gallery</strong> - nine captioned images laid out with CSS Grid</li>
+                <li><strong>About</strong> - this page</li>
+            </ul>
+
+            <a href="gallery.html" class="btn btn-primary">Back to Gallery</a>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <a href="gallery.html" class="logo"><span class="logo-mark">L</span>Protocal</a>
+                <p>A simple photo gallery website built with HTML and CSS for CCS114 Web Technologies.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Account</h3>
+                <ul>
+                    <li><a href="signup.html">Signup</a></li>
+                    <li><a href="index.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 Protocal Gallery. CCS114 Web Technologies - Prelim Laboratory 2.</p>
+    </footer>
+
+</body>
+</html>

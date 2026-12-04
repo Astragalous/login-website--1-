@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Protocal Gallery - a simple multi-page website built with HTML and CSS.">
+    <title>Login | Protocal Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <main class="auth-wrapper">
+            <!-- Brand panel -->
+            <aside class="auth-brand">
+                <a href="index.html" class="logo"><span class="logo-mark">L</span>Protocal</a>
+                <div>
+                    <h2>Discover beautiful moments.</h2>
+                    <p>Sign in to explore the Protocal photo gallery.</p>
+                    <ul class="feature-list">
+                        <li>Curated collection of nine scenes</li>
+                        <li>Clean, fast and mobile friendly</li>
+                        <li>Simple and secure sign in</li>
+                    </ul>
+                </div>
+                <p class="brand-note">CCS114 Web Technologies - Prelim Laboratory 2</p>
+            </aside>
+
+        <!-- Form panel -->
+        <section class="auth-card">
+            <!-- Website title -->
+            <h1>Welcome back</h1>
+            <p class="subtitle">Log in to your Protocal Gallery account</p>
+
+            <!-- No JavaScript/PHP: the form simply redirects to gallery.html -->
+            <form action="gallery.html">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter your username" autocomplete="username">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password">
+                </div>
+
+                <label class="remember"><input type="checkbox"> Remember me</label>
+
+                <div class="button-stack">
+                    <!-- Login button -> Image Gallery page -->
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <p class="divider">Don't have an account?</p>
+                    <!-- Signup button -> Signup page -->
+                    <a href="signup.html" class="btn btn-outline">Signup</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
